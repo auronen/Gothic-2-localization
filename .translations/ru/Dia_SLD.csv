@@ -369,7 +369,7 @@
 "Scripts/Content/Story/Dialoge/DIA_SLD_800_Lee_DI.d:212","Sehr gut. Dann sag dem Kapitän, dass er ablegen soll.","Очень хорошо. Тогда скажи капитану, чтобы поднимал якорь.","","","DIA_Lee_DI_UndeadDragonDead_04_01","",""
 "Scripts/Content/Story/Dialoge/DIA_SLD_800_Lee_DI.d:217","Du bringst mich doch noch zum Festland, oder?","Ты ведь доставишь меня на материк, да?","","","DIA_Lee_DI_UndeadDragonDead_04_02","",""
 "Scripts/Content/Story/Dialoge/DIA_SLD_800_Lee_DI.d:218","Ja. Khorinis wird auch ohne dich auskommen.","Да. Хоринис проживет и без тебя.","","","DIA_Lee_DI_UndeadDragonDead_15_03","",""
-"Scripts/Content/Story/Dialoge/DIA_SLD_800_Lee_DI.d:220","Dann kann ich dem König endlich meine lang ersehnte Aufwartung machen.","Значит, я наконец смогу нанести так долго откладываемый визит вежливости королю.","","","DIA_Lee_Add_04_26","",""
+"Scripts/Content/Story/Dialoge/DIA_SLD_800_Lee_DI.d:220","Dann kann ich dem König endlich meine lang ersehnte Aufwartung machen.","Значит, я наконец смогу нанести королю так долго откладываемый визит вежливости.","","False","DIA_Lee_Add_04_26","",""
 "Scripts/Content/Story/Dialoge/DIA_SLD_800_Lee_DI.d:221","Ich habe lange darauf gewartet...","Я столько ждал этого...","","","DIA_Lee_Add_04_27","",""
 "Scripts/Content/Story/Dialoge/DIA_SLD_800_Lee_DI.d:222","Was meinst du? Sollte es sich am Ende doch noch bezahlt gemacht haben, Geduld zu bewahren?","Как ты думаешь? Разве терпение не должно быть вознаграждено?","","","DIA_Lee_DI_UndeadDragonDead_04_05","",""
 "Scripts/Content/Story/Dialoge/DIA_SLD_800_Lee_DI.d:223","Geduld und die passenden Argumente.","Терпение и убийственные доводы.","","","DIA_Lee_DI_UndeadDragonDead_15_06","",""
